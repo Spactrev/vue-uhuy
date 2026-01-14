@@ -1,0 +1,43 @@
+/* src/styles/base.css */
+
+:root {
+  /* Set base font size and line height */
+  font-size: 16px;
+  line-height: 1.5;
+
+  /* Smooth scrolling for the whole page */
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Remove default margin */
+  margin: 0;
+  /* Use a nice default font */
+  font-family: var(--font-body);
+  /* Default text and background colors */
+  background-color: var(--c-paper);
+  color: var(--c-ink);
+  /* Antialiasing for smoother fonts */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Animation utilities */
+.will-appear {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.19, 1, 0.22, 1), transform 1s cubic-bezier(0.19, 1, 0.22, 1);
+  transition-delay: var(--delay, 0s);
+}
+
+.will-appear.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Accessibility: Reduce motion if the user prefers it */
+@media (prefers-reduced-motion: reduce) {
+  .will-appear {
+    transition: none;
+  }
+}

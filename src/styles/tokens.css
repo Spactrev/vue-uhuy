@@ -1,0 +1,31 @@
+
+:root {
+  /* Primary */
+  --c-blue: #305298;       /* background biru */
+  --c-cream: #EADEC8;      /* headline krem */
+  --c-ink: #171717;        /* teks body */
+  --c-white: #ffffff;
+
+  /* Paper */
+  --c-paper: #FAFAFA;
+
+  /* Spacing */
+  --pad-x: clamp(16px, 4vw, 64px);
+  --pad-y: clamp(16px, 3vw, 56px);
+
+  /* Typography */
+  --font-display: "Bebas Neue", system-ui, sans-serif;
+  --font-body: "Poppins", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-script: "Great Vibes", cursive;
+
+  /* Type scale (fluid) */
+  --fs-h1: clamp(56px, 8vw, 150px);
+  --fs-h2: clamp(34px, 4.5vw, 74px);
+  --fs-body: clamp(14px, 1.2vw, 18px);
+  --fs-small: clamp(12px, 1vw, 14px);
+
+  /* Effects */
+  --shadow-soft: 0 18px 40px rgba(0,0,0,.16);
+  --outline: 10px; /* outline cutout */
+  --radius-pill: 999px;
+}
